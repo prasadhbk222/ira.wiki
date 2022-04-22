@@ -2,7 +2,7 @@
 
 Logins to an instructor account and returns the JWT-token if the account is present.
 
-**URL:** `/instructor/login/`
+**URL:** `/api/instructor/login/`
 
 **Method:** `POST`
 

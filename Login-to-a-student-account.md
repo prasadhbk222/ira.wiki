@@ -2,7 +2,7 @@
 
 Logins to a student account and returns the JWT-token if the account is present.
 
-**URL:** `/student/login/`
+**URL:** `/api/student/login/`
 
 **Method:** `POST`
 

@@ -2,7 +2,7 @@
 
 Creates an instructor account if the account for that instructor does not already exist. Each email ID can have only one instructor account.
 
-**URL:** `/instructor/register/`
+**URL:** `/api/instructor/register/`
 
 **Method:** `POST`
 

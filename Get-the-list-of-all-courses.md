@@ -2,7 +2,7 @@
 
 Returns the list of all courses (published) available for students to enroll.
 
-**URL:** `/courses`
+**URL:** `/api/courses`
 
 **Method:** `GET`
 

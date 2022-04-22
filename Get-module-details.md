@@ -2,7 +2,7 @@
 
 Returns the course module details for the valid course id and module id.
 
-**URL:** `/courses/:courseId/module/:moduleId`
+**URL:** `/api/course/:courseId/module/:moduleId`
 
 **URL Parameters** : `courseId=[integer]` where `courseId` is the ID of the course and `moduleId=[integer]` where `moduleId` is the ID of the module which needs to be retrieved.
 
@@ -59,97 +59,91 @@ Returns the course module details for the valid course id and module id.
 
 ```json
 {
-    "ID": 3,
-    "CreatedAt": "2022-03-29T15:59:30.720816273-04:00",
-    "UpdatedAt": "2022-03-29T15:59:30.720816273-04:00",
-    "DeletedAt": null,
-    "title": "My first quiz",
-    "type": "quiz",
-    "isPrivate": true,
-    "courseId": 1,
-    "video": {
-        "ID": 0,
-        "CreatedAt": "0001-01-01T00:00:00Z",
-        "UpdatedAt": "0001-01-01T00:00:00Z",
+    "module": {
+        "ID": 28,
+        "CreatedAt": "2022-04-19T18:18:22.860246594-04:00",
+        "UpdatedAt": "2022-04-19T18:18:22.860246594-04:00",
         "DeletedAt": null,
-        "key": null,
-        "moduleId": 0
+        "title": "Module 1",
+        "type": "quiz",
+        "isPrivate": true,
+        "courseId": 60,
+        "video": {
+            "ID": 0,
+            "CreatedAt": "0001-01-01T00:00:00Z",
+            "UpdatedAt": "0001-01-01T00:00:00Z",
+            "DeletedAt": null,
+            "key": null,
+            "moduleId": 0
+        },
+        "quiz": {
+            "ID": 23,
+            "CreatedAt": "2022-04-19T18:18:23.195037577-04:00",
+            "UpdatedAt": "2022-04-19T18:18:23.195037577-04:00",
+            "DeletedAt": null,
+            "moduleId": 28,
+            "numOfQuestions": 2,
+            "questions": [
+                {
+                    "ID": 31,
+                    "CreatedAt": "2022-04-19T18:18:23.264510865-04:00",
+                    "UpdatedAt": "2022-04-19T18:18:23.264510865-04:00",
+                    "DeletedAt": null,
+                    "quizId": 23,
+                    "content": "what is your name",
+                    "options": [
+                        {
+                            "ID": 67,
+                            "CreatedAt": "2022-04-19T18:18:23.369125439-04:00",
+                            "UpdatedAt": "2022-04-19T18:18:23.369125439-04:00",
+                            "DeletedAt": null,
+                            "questionId": 31,
+                            "content": "option 1 Nikhil",
+                            "isCorrect": false
+                        },
+                        {
+                            "ID": 68,
+                            "CreatedAt": "2022-04-19T18:18:23.43955819-04:00",
+                            "UpdatedAt": "2022-04-19T18:18:23.43955819-04:00",
+                            "DeletedAt": null,
+                            "questionId": 31,
+                            "content": "option 2 Prasad",
+                            "isCorrect": true
+                        }
+                    ]
+                },
+                {
+                    "ID": 32,
+                    "CreatedAt": "2022-04-19T18:18:23.509318267-04:00",
+                    "UpdatedAt": "2022-04-19T18:18:23.509318267-04:00",
+                    "DeletedAt": null,
+                    "quizId": 23,
+                    "content": "Which course you want to take",
+                    "options": [
+                        {
+                            "ID": 69,
+                            "CreatedAt": "2022-04-19T18:18:23.578952684-04:00",
+                            "UpdatedAt": "2022-04-19T18:18:23.578952684-04:00",
+                            "DeletedAt": null,
+                            "questionId": 32,
+                            "content": "option 1 AOA",
+                            "isCorrect": true
+                        },
+                        {
+                            "ID": 70,
+                            "CreatedAt": "2022-04-19T18:18:23.648704235-04:00",
+                            "UpdatedAt": "2022-04-19T18:18:23.648704235-04:00",
+                            "DeletedAt": null,
+                            "questionId": 32,
+                            "content": "option 2 NN",
+                            "isCorrect": false
+                        }
+                    ]
+                }
+            ]
+        }
     },
-    "quiz": {
-        "ID": 1,
-        "CreatedAt": "2022-03-29T15:59:30.724672313-04:00",
-        "UpdatedAt": "2022-03-29T15:59:30.724672313-04:00",
-        "DeletedAt": null,
-        "moduleId": 3,
-        "numOfQuestions": 2,
-        "Questions": [
-            {
-                "ID": 1,
-                "CreatedAt": "2022-03-29T15:59:30.728504683-04:00",
-                "UpdatedAt": "2022-03-29T15:59:30.728504683-04:00",
-                "DeletedAt": null,
-                "quizId": 1,
-                "content": "Question no 1",
-                "options": [
-                    {
-                        "ID": 1,
-                        "CreatedAt": "2022-03-29T15:59:30.73140761-04:00",
-                        "UpdatedAt": "2022-03-29T15:59:30.73140761-04:00",
-                        "DeletedAt": null,
-                        "questionId": 1,
-                        "content": "Que 1 Option 1",
-                        "isCorrect": true
-                    },
-                    {
-                        "ID": 2,
-                        "CreatedAt": "2022-03-29T15:59:30.735281479-04:00",
-                        "UpdatedAt": "2022-03-29T15:59:30.735281479-04:00",
-                        "DeletedAt": null,
-                        "questionId": 1,
-                        "content": "Que 1 Option 2",
-                        "isCorrect": false
-                    }
-                ]
-            },
-            {
-                "ID": 2,
-                "CreatedAt": "2022-03-29T15:59:30.738947724-04:00",
-                "UpdatedAt": "2022-03-29T15:59:30.738947724-04:00",
-                "DeletedAt": null,
-                "quizId": 1,
-                "content": "Question no 2",
-                "options": [
-                    {
-                        "ID": 3,
-                        "CreatedAt": "2022-03-29T15:59:30.744589346-04:00",
-                        "UpdatedAt": "2022-03-29T15:59:30.744589346-04:00",
-                        "DeletedAt": null,
-                        "questionId": 2,
-                        "content": "Que 2 Option 1",
-                        "isCorrect": false
-                    },
-                    {
-                        "ID": 4,
-                        "CreatedAt": "2022-03-29T15:59:30.747562509-04:00",
-                        "UpdatedAt": "2022-03-29T15:59:30.747562509-04:00",
-                        "DeletedAt": null,
-                        "questionId": 2,
-                        "content": "Que 2 Option 2",
-                        "isCorrect": true
-                    },
-                    {
-                        "ID": 5,
-                        "CreatedAt": "2022-03-29T15:59:30.751027907-04:00",
-                        "UpdatedAt": "2022-03-29T15:59:30.751027907-04:00",
-                        "DeletedAt": null,
-                        "questionId": 2,
-                        "content": "Que 2 Option 3",
-                        "isCorrect": false
-                    }
-                ]
-            }
-        ]
-    }
+    "score": 1
 }
 ```
 

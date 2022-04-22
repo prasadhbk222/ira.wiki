@@ -2,7 +2,7 @@
 
 Add a quiz module to the course if the course belongs to the logged-in instructor.
 
-**URL:** `/instructor/course/:courseId/module/quiz`
+**URL:** `/api/instructor/course/:courseId/module/quiz`
 
 **URL Parameters** : `courseId=[integer]` where `courseId` is the ID of the course to which module needs to be added.
 

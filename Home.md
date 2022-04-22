@@ -1,12 +1,15 @@
-Welcome to the ira wiki!
+Welcome to the ira wiki! check our application at [https://iraelearning.com](https://iraelearning.com)
 ## Table of Contents
 * Sprint Progress:
   * [Sprint 1](https://github.com/fourth-idiot/ira/wiki/Sprint-1)
   * [Sprint 2](https://github.com/fourth-idiot/ira/wiki/Sprint-2)
   * [Sprint 3](https://github.com/fourth-idiot/ira/wiki/Sprint-3)
+  * [Sprint 4](https://github.com/fourth-idiot/ira/wiki/Sprint-4)
+* [Database design](https://github.com/fourth-idiot/ira/wiki/Database-Design)
+* [CI/CD using GitHub Actions](https://github.com/fourth-idiot/ira/wiki/CI-CD-pipeline-using-GitHub-Actions)
 * [How to run the project?](https://github.com/fourth-idiot/ira/wiki/How-to-run-the-project%3F)
 * [Sprint 3 UI Screenshots](https://github.com/fourth-idiot/ira/wiki/Sprint-3-UI-Screenshots)
-* Back-end API documentation:
+* [Back-end API documentation](https://github.com/fourth-idiot/ira/wiki/REST-API-Documentation)
   * [Create an instructor account](https://github.com/fourth-idiot/ira/wiki/Create-an-instructor-account)
   * [Login to an instructor account](https://github.com/fourth-idiot/ira/wiki/Login-to-an-instructor-account)
   * [Create a student account](https://github.com/fourth-idiot/ira/wiki/Create-a-student-account)
@@ -19,8 +22,9 @@ Welcome to the ira wiki!
   * [Update the course description by an instructor](https://github.com/fourth-idiot/ira/wiki/Update-the-course-description-by-an-instructor)
   * [Add video module to the course](https://github.com/fourth-idiot/ira/wiki/Add-video-module-to-the-course)
   * [Add quiz module to the course](https://github.com/fourth-idiot/ira/wiki/Create-new-quiz-module)
+  * [Calculate student quiz score](https://github.com/fourth-idiot/ira/wiki/Calculate-Student's-quiz-score)
   * [Get course details](https://github.com/fourth-idiot/ira/wiki/Get-course-details)
   * [Get module details](https://github.com/fourth-idiot/ira/wiki/Get-module-details)
   * [Check if the student is enrolled in a course](https://github.com/fourth-idiot/ira/wiki/Check-if-student-is-enrolled)
   * [Enroll a student into a particular course](https://github.com/fourth-idiot/ira/wiki/Enroll-a-student-into-a-particular-course)
-  * [Get the list of all courses enrolled by a student](https://github.com/fourth-idiot/ira/wiki/Get-all-the-list-of-all-courses-enrolled-by-a-student)
+  * [Get the list of all courses enrolled by a student](https://github.com/fourth-idiot/ira/wiki/Get-all-the-list-of-all-courses-enrolled-by-a-student)  

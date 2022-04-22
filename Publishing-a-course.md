@@ -2,7 +2,7 @@
 
 Returns json  with course details
 
-**URL:** `instructor/course/:courseId/publish`
+**URL:** `/api/instructor/course/:courseId/publish`
 
 **Method:** `PUT`
 

@@ -2,7 +2,7 @@
 
 Returns the list of courses (published and unpublished) created by the logged-in instructor.
 
-**URL:** `/instructor/courses`
+**URL:** `/api/instructor/courses`
 
 **Method:** `GET`
 

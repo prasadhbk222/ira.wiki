@@ -2,7 +2,7 @@
 
 Create a course corresponding to the logged-in instructor.
 
-**URL:** `/instructor/course/`
+**URL:** `/api/instructor/course/`
 
 **Method:** `POST`
 

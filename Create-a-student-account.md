@@ -2,7 +2,7 @@
 
 Creates a student account if the account for that student does not already exist. Each email ID can have only one student account.
 
-**URL:** `/student/register/`
+**URL:** `/api/student/register/`
 
 **Method:** `POST`
 
